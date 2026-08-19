@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Asynchronous Function</title>
+</head>
+
+<body>
+
+    <h2>Asynchronous Function</h2>
+
+    <p id="output"></p>
+
+    <script>
+
+        // Async function
+        async function showMessage() {
+
+            document.getElementById("output").innerHTML =
+                "Please wait...";
+
+            // Wait for 2 seconds
+            await new Promise(function(resolve) {
+                setTimeout(resolve, 2000);
+            });
+
+            document.getElementById("output").innerHTML =
+                "Hello! 2 seconds are completed.";
+        }
+
+        showMessage();
+
+    </script>
+
+</body>
+</html>
